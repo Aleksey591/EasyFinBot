@@ -15,7 +15,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 from aiogram.types import CallbackQuery, Message
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9203871552:AAGIX4f2c-XZ_tX-xUnroeoMMWD9ad7deRI")
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 DB_PATH = "/data/finance.db"
 
 CATEGORIES = {
