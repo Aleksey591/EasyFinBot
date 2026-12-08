@@ -453,7 +453,8 @@ async def cmd_export(message: Message):
 
     await message.answer_document(file, caption="📊 Ваша история операций в формате CSV (Excel)")
 @router.message(Command("fixed"))
-async def cmd_fixed(message: Message):
+async def cmd_fixed(message: Message, state: FSMContext):
+    await state.clear()
     kb = InlineKeyboardBuilder()
     kb.button(text="➕ Добавить платеж", callback_data="fixed_add")
     kb.button(text="📋 Список платежей", callback_data="fixed_list")
