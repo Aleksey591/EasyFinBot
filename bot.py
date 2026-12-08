@@ -16,7 +16,7 @@ from aiogram.types import CallbackQuery, Message
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-DB_PATH = "/data/finance.db"
+DB_PATH = "finance.db"
 
 CATEGORIES = {
     "expense": [
