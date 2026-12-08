@@ -32,7 +32,7 @@ def run_web_server():
 threading.Thread(target=run_web_server, daemon=True).start()
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
-DB_PATH = "finance.db"
+DB_PATH = "/data/finance.db"
 
 CATEGORIES = {
     "expense": [
